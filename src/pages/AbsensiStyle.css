@@ -1,0 +1,246 @@
+/* Menghilangkan efek sorot biru default ponsel saat menyentuh tombol */
+* {
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+/* Background Utama khas Aplikasi FinTech/Travel */
+.medical-clean-bg {
+  --background: #f4f6f9;
+}
+
+.medical-toolbar {
+  --background: #0288d1;
+  --color: #ffffff;
+  font-weight: 600;
+}
+
+.absensi-wrapper {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+/* Premium Card Layout */
+.profile-card-premium {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  border: 1px solid #eef2f5;
+  margin: 0 0 24px 0;
+  padding: 4px;
+}
+
+.profile-item {
+  --padding-start: 8px;
+}
+
+/* Avatar Medis Simpel Bulat */
+.avatar-medical-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #e3f2fd;
+  border: 2px solid #0288d1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plus-symbol {
+  color: #0288d1;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.pegawai-nama {
+  font-size: 16px;
+  font-weight: 700;
+  color: #212121;
+}
+
+.pegawai-nip {
+  font-size: 12px;
+  color: #666;
+  margin-top: 2px;
+}
+
+.status-badge {
+  font-size: 11px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* Detail Row CSS */
+.time-item, .schedule-item {
+  --min-height: 44px;
+  --padding-start: 8px;
+  font-size: 13px;
+}
+
+.time-text {
+  color: #424242;
+  font-weight: 500;
+}
+
+.label-kecil {
+  font-size: 11px;
+  color: #888;
+}
+
+.schedule-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #212121;
+  margin: 0;
+}
+
+.btn-ubah {
+  --border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* --- KUNCI UTAMA VIEWPORT KAMERA --- */
+.camera-biometric-viewport {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  margin: 16px 0;
+}
+
+.camera-scanner-ring {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  border: 4px solid #0288d1; /* Ring Biru Medis */
+  box-shadow: 0 0 0 8px rgba(2, 136, 209, 0.1);
+  overflow: hidden;
+  background: #eaedf2;
+}
+
+.camera-placeholder-bg {
+  width: 100%;
+  height: 100%;
+  background: #e0e4eb; /* Gantilah dengan feed video web camera */
+}
+
+/* Target Face Finder Overlay */
+.face-guideline-overlay {
+  position: absolute;
+  top: 15%;
+  left: 20%;
+  width: 60%;
+  height: 70%;
+  border: 2px dashed rgba(2, 136, 209, 0.5);
+  border-radius: 50% 50% 40% 40%;
+  pointer-events: none;
+}
+
+.camera-instruction-text {
+  font-size: 13px;
+  color: #616161;
+  margin-top: 16px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* --- FOOTER & FIX BOTTOM BUTTONS --- */
+.medical-footer {
+  background: #ffffff;
+  border-top: 1px solid #eef2f5;
+}
+
+.realtime-status-bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #f1f3f5;
+}
+
+.status-indicator-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-indicator-tag.success { color: #2e7d32; }
+.status-indicator-tag.info { color: #0288d1; }
+
+.action-button-container {
+  padding: 12px 16px 16px 16px;
+}
+
+/* Tombol Eksekusi Utama Ala Traveloka */
+.btn-capture-premium {
+  --background: linear-gradient(90deg, #0288d1 0%, #0097a7 100%);
+  --background-activated: linear-gradient(90deg, #01579b 0%, #006064 100%);
+  --border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  height: 52px;
+  margin: 0;
+  box-shadow: 0 4px 14px rgba(2, 136, 209, 0.3);
+}
+
+.webcam-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%; /* Membuat video jadi bulat */
+}
+
+.camera-scanner-ring {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  overflow: hidden; /* Memotong video agar mengikuti border-radius */
+  position: relative;
+  border: 5px solid #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.success-modal {
+  --width: 90%;
+  --height: auto;
+  --border-radius: 20px;
+}
+
+.modal-content {
+  padding: 30px;
+  text-align: center;
+}
+
+.icon-wrapper {
+  background: #e6f7ef; /* Hijau muda lembut */
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+}
+
+.success-icon {
+  font-size: 50px;
+  color: #2dd36f; /* Hijau utama */
+}
+
+.summary-box {
+  background: #f4f5f8;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 20px 0;
+  text-align: left;
+  font-size: 0.9em;
+  color: #666;
+}

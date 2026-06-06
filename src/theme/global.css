@@ -1,0 +1,120 @@
+/* --- PRESET SPLASH SCREEN PREMIUM --- */
+.splash-screen-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #ffffff 0%, #e3f2fd 100%);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+}
+
+.splash-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.splash-logo-wrapper {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  margin-bottom: 24px;
+}
+
+.splash-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+}
+
+/* Efek Riak Denyut Nadi Medis di Belakang Logo */
+.splash-pulse-ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(2, 136, 209, 0.15);
+  border-radius: 50%;
+  animation: splashPulse 2s infinite ease-in-out;
+  z-index: 1;
+}
+
+.splash-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #01579b;
+  letter-spacing: 1px;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.splash-version {
+  font-size: 12px;
+  background: #0288d1;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 6px;
+  vertical-align: middle;
+  margin-left: 4px;
+}
+
+.splash-subtitle {
+  font-size: 13px;
+  color: #546e7a;
+  margin: 6px 0 32px 0;
+  font-weight: 500;
+}
+
+/* Progress Bar Horizontal Halus ala Aplikasi Kelas Atas */
+.splash-loading-bar {
+  width: 140px;
+  height: 4px;
+  background: #cfd8dc;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.splash-loading-progress {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #0288d1, #0097a7);
+  animation: progressIndeterminate 1.5s infinite linear;
+  transform-origin: left;
+}
+
+.splash-secure-text {
+  font-size: 11px;
+  color: #78909c;
+  font-weight: 600;
+}
+
+/* --- KEYFRAMES ANIMASI --- */
+@keyframes splashPulse {
+  0% { transform: scale(0.95); opacity: 0.5; }
+  50% { transform: scale(1.2); opacity: 0.8; }
+  100% { transform: scale(0.95); opacity: 0.5; }
+}
+
+@keyframes progressIndeterminate {
+  0% { transform: translateX(-100%) scaleX(0.4); }
+  50% { transform: translateX(0%) scaleX(0.4); }
+  100% { transform: translateX(100%) scaleX(0.4); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -40,6 +40,10 @@ export default ({ mode }: { mode: string }) => {
           ]
         }
       })
-    ]
+    ],
+    define: {
+      // Memperbaiki error crypto saat build
+      'global': {},
+    }
   });
 };

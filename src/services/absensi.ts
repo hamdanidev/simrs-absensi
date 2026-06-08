@@ -42,10 +42,6 @@ export async function getBiodataDanJadwal(nikNumber: string): Promise<FetchDataR
       fetch(jadwalUrl)
     ]);
 
-    if (!biodataRes.ok || !jadwalRes.ok) {
-      throw new Error('Gagal mengambil data dari server');
-    }
-
     const biodataJson = await biodataRes.json();
     const jadwalJson = await jadwalRes.json();
 

@@ -607,7 +607,7 @@ const AbsensiPage: React.FC = () => {
         onDidDismiss={() => setShowJadwalPicker(false)}
         header="Pilih Jadwal Shift"
         buttons={jadwal.map((item) => ({
-          text: `${item.layanan} (${item.mulai} - ${item.selesai})`,
+          text: `${item.layanan || item.ruangan} (${item.mulai} - ${item.selesai})`,
           handler: () => {
             setSelectedJadwal(item);
           }

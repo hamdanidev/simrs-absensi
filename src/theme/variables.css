@@ -1,2 +1,16 @@
 /* For information on how to create your own theme, please refer to:
 http://ionicframework.com/docs/theming/ */
+
+.medical-footer {
+  /* Memberikan ruang agar tidak tertutup tombol navigasi Android */
+  padding-bottom: env(safe-area-inset-bottom);
+  
+  /* Tambahkan margin ekstra jika perlu, agar tombol terlihat nyaman */
+  margin-bottom: 10px; 
+  background: transparent;
+}
+
+/* Memastikan container tombol memiliki ruang nafas */
+.action-button-container {
+  padding: 0 16px 10px 16px; /* Padding kiri-kanan agar tombol tidak terlalu lebar */
+}

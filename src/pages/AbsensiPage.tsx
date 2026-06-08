@@ -36,7 +36,7 @@ import { checkAttendanceReq } from '../lib/geoLocation';
 import { getBiodataDanJadwal } from '../services/absensi';
 import { formatDate, getCurrentTime } from '../helpers/date';
 import { ABSEN_APOTEKER_JADWAL_DATANG, ABSEN_APOTEKER_JADWAL_PULANG, ABSEN_BIDAN_JADWAL_DATANG, ABSEN_BIDAN_JADWAL_PULANG, ABSEN_GIGI_JADWAL_DATANG, ABSEN_GIGI_JADWAL_PULANG, ABSEN_PERAWAT_JADWAL_DATANG, ABSEN_PERAWAT_JADWAL_PULANG, ABSEN_PETUGAS_LAINNYA_JADWAL_DATANG, ABSEN_PETUGAS_LAINNYA_JADWAL_PULANG, ABSEN_SEND_KETERANGAN_SPESIALIS, ABSEN_SPESIALIS_JADWAL_DATANG, ABSEN_SPESIALIS_JADWAL_PULANG, ABSEN_STAFF_JADWAL_DATANG, ABSEN_STAFF_JADWAL_PULANG, ABSEN_UMUM_JADWAL_DATANG, ABSEN_UMUM_JADWAL_PULANG } from "../constants/api";
-import { putOpBasic } from "../lib/api";
+import { base64ToBlob, putOpBasic } from "../lib/api";
 
 interface TipeAbsenState {
   teks: string;
@@ -171,8 +171,9 @@ const AbsensiPage: React.FC = () => {
       let values = { id: selectedJadwal.id };
 
       const formData = new FormData();
+      const imageBlob = base64ToBlob(imageSrc);
 
-      formData.append('foto', imageSrc);
+      formData.append('foto', imageBlob, `${selectedJadwal.id}_${tipeAbsen.kd}.jpg`);
 
       let newValues = Object.assign({}, values);
 

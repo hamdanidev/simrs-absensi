@@ -1,0 +1,10 @@
+{
+  "appId": "com.rsudam.absensi",
+  "appName": "Absensi RSUDAM",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "webContentsDebuggingEnabled": true,
+    "allowMixedContent": true
+  }
+}

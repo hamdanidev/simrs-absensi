@@ -114,3 +114,9 @@ export interface FetchDataResponse {
   biodata: PegawaiData | null;
   jadwals: JadwalData[];
 }
+
+export interface ApiResponse<T = any> {
+  statusCode: number;
+  response: T | null;
+  errors: string | unknown;
+}

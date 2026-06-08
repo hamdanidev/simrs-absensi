@@ -20,3 +20,41 @@ export async function fetchBasicData<T = any>(apiPath: string): Promise<T | null
     return null;
   }
 }
+export async function putOpBasic(apiPath : string, payloads : any, needAuth = false) {
+  let baseUrl: string = APP_CONFIG.BASE_URL;
+  const apiFullPath: string = baseUrl + '/' + apiPath;
+
+  let statusCode = 0;
+  let response = null;
+  let errors = '';
+
+  try {
+
+    const req = await fetch(apiFullPath, {
+      method: 'PUT',
+      body: payloads
+    });
+
+    if (req.ok) {
+      statusCode = req.status;
+      response = await req.json();
+    } else {
+      if (req.status >= 400) {
+        statusCode = req.status;
+        const resp = await req.json();
+
+        if (import.meta.env.DEV) {
+          errors = resp.error;
+        } else {
+          errors = resp.error;
+        }
+
+      }
+    }
+
+    return { statusCode: statusCode, response: response, errors: errors };
+
+  } catch (error) {
+    return { statusCode: 500, response: response, errors: 'Error' };
+  }
+}

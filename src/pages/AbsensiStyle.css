@@ -208,39 +208,96 @@
   box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
 
+/* --- Styling Modal Sukses Premium --- */
 .success-modal {
   --width: 90%;
+  --max-width: 400px;
   --height: auto;
   --border-radius: 20px;
 }
 
 .modal-content {
-  padding: 30px;
+  padding: 24px;
   text-align: center;
+  background: #ffffff;
 }
 
 .icon-wrapper {
-  background: #e6f7ef; /* Hijau muda lembut */
-  width: 80px;
-  height: 80px;
+  background: #e6f7ef;
+  width: 70px;
+  height: 70px;
   border-radius: 50%;
   display: flex;
   justify-content: center;
   align-items: center;
-  margin: 0 auto 20px;
+  margin: 0 auto 16px;
 }
 
 .success-icon {
-  font-size: 50px;
-  color: #2dd36f; /* Hijau utama */
+  font-size: 40px;
+  color: #2dd36f;
 }
 
+/* Badge Status Waktu (Telat / Awal) */
+.status-badge-large {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+.bg-success { background: #e6f7ef; color: #28ba62; }
+.bg-danger { background: #fdeded; color: #eb445a; }
+.bg-warning { background: #fff8e6; color: #ffc409; }
+.bg-primary { background: #e3f2fd; color: #0288d1; }
+
+/* Box Detail Data */
 .summary-box {
-  background: #f4f5f8;
-  padding: 15px;
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
   border-radius: 12px;
-  margin: 20px 0;
+  padding: 16px;
+  margin-bottom: 24px;
   text-align: left;
-  font-size: 0.9em;
-  color: #666;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.summary-item:last-child {
+  margin-bottom: 0;
+}
+
+.summary-label {
+  color: #757575;
+  width: 40%;
+}
+
+.summary-value {
+  color: #212121;
+  font-weight: 600;
+  width: 60%;
+  text-align: right;
+  word-wrap: break-word;
+}
+
+.divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 12px 0;
+}
+
+.highlight-time {
+  align-items: center;
+}
+
+.summary-value-large {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0288d1;
 }
